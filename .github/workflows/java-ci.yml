@@ -25,7 +25,7 @@ jobs:
   # JOB 1: SECRET SCANNING
   security-scan:
     name: Secret Detection - Gitleaks
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     timeout-minutes: 10
 
     permissions:
@@ -47,7 +47,7 @@ jobs:
   # JOB 2: BUILD AND STATIC SECURITY ANALYSIS
   build:
     name: Java Build and CodeQL Analysis
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     timeout-minutes: 20
 
     permissions:
